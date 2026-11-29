@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="body-servico">
+    <header>
+        <a href="index.html">
+            <img src="tomatttios.png" alt="Logo" width="50">
+        </a>
+        <nav>
+            <a href="about.html">About me</a>
+            <a href="servicos.html" id="a_special">Services</a>
+            <a href="portifolio.html">Portfolio</a>
+        </nav>
+    </header>
+    <main>
+        <section id="comissions">
+            <div id="comission-titulo">
+                <h2><img src="14.png" alt=""></h2>
+            </div>
+            <article id="fully-rendered">
+                <div id="pap-estrela-coelho">
+                    <h3><img src="fully19.png" alt=""></h3>
+                    <img src="papel18.png" class="papel" id="papel1">
+                    <img src="coelho16.png" alt="" id="coelho">
+                    <a href="https://vgen.co/Tomattios/service/-fully-rendered-/6d16c3d0-466c-4319-9e22-9db869d1ec4d" target="_blank"><img src="estrela15.png"  alt="" id="estrela-rendered"></a>
+                </div>
+                <div onclick="document.getElementById('minhaModalFully').showModal()" id="button-fully" class="moldura-container2">
+                    <img id="imagem-fully1-modal" class="imagem-servico" src="desenhos/full-rendered/fully1.png" alt="">
+                    <img id="imagem-fully2-modal" class="imagem-servico" src="desenhos/full-rendered/fully2.png" alt="">
+                </div>
+                <dialog id="minhaModalFully">
+                    <div class="diacarrossel">
+                        <div class="carrossel">
+                            <div class="slides">
+                                <img src="desenhos/full-rendered/fully1.png" alt="">
+                                <img src="desenhos/full-rendered/fully2.png" alt="">
+                                <img src="desenhos/full-rendered/fully3.png" alt="">
+                            </div>
+                            <button class="left"><img src="postit4.png" alt=""></button>
+                            <button class="right"><img src="postit4.png" alt=""></button>
+                        </div>
+                    </div>
+                    <button class="fechar-btn" onclick="document.getElementById('minhaModalFully').close()">Fechar</button>
+            </dialog>
+            </article>
+            <article id="stylized">
+                <div onclick="document.getElementById('minhaModalStylized').showModal()" id="button-stylized" class="moldura-container2">
+                    <img id="imagem-stylized1-modal" class="imagem-servico" src="desenhos/stylized/7.png" alt="">
+                    <img id="imagem-stylized2-modal" class="imagem-servico" src="desenhos/stylized/stylized.png" alt="">
+                </div>
+                <dialog id="minhaModalStylized">
+                    <div class="diacarrossel">
+                        <div class="carrossel">
+                            <div class="slides">
+                                <img src="desenhos/stylized/7.png" alt="">
+                                <img src="desenhos/stylized/stylized.png" alt="">
+                            </div>
+                            <button class="left"><img src="postit4.png" alt=""></button>
+                            <button class="right"><img src="postit4.png" alt=""></button>
+                        </div>
+                    </div>
+                    <button onclick="document.getElementById('minhaModalStylized').close()">Fechar</button>
+                </dialog>
+                <div id="papel-stylized">
+                    <h3><img src="stylized23.png" alt=""></h3>
+                    <img src="papelstylized26.png" alt="" class="papel" id="papel2">
+                    <a href="https://vgen.co/Tomattios/service/-stylized-cel-shading-/d061d6b9-73f2-4789-b6b3-491ebb6727c4" target="_blank"><img src="iwant27.png" alt="" id="estrela-stylized"></a>
+                </div>
+            </article>
+            <article id="chibi">
+                <div id="papel-chibi">
+                    <h3><img src="chibi24.png" alt=""></h3>
+                    <img src="papelchibi25.png" alt="" class="papel" id="papel3">
+                    <a href="https://vgen.co/Tomattios/service/-chibi-/1126b42b-ad08-47ec-93cc-390760eab73a" target="_blank"><img src="estrela15.png" alt="" id="estrela-chibi"></a>
+                </div>
+                <div onclick="document.getElementById('minhaModalChibi').showModal()" id="button-chibi" class="moldura-container2">
+                    <img id="imagem-fully1-modal" class="imagem-servico" src="desenhos/chibi/30.png" alt="">
+                    <img id="imagem-fully2-modal" class="imagem-servico" src="desenhos/chibi/31.png" alt="">
+                </div>
+                <dialog id="minhaModalChibi">
+                    <div class="diacarrossel">
+                        <div class="carrossel">
+                            <div class="slides">
+                                <img src="desenhos/chibi/29.png" alt="">
+                                <img src="desenhos/chibi/30.png" alt="">
+                                <img src="desenhos/chibi/31.png" alt="">
+                            </div>
+                            <button class="left"><img src="postit4.png" alt=""></button>
+                            <button class="right"><img src="postit4.png" alt=""></button>
+                        </div>
+                    </div>
+                    <button onclick="document.getElementById('minhaModalChibi').close()">Fechar</button>
+            </article>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
