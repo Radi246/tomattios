@@ -686,7 +686,7 @@ button img {
     width: 30%;
 }
 
-/*Modal aqui tá começando - mateus*/
+/*Modal aqui tá começando - eu*/
 
 
 dialog[open] {
@@ -789,7 +789,7 @@ dialog > button {
 /*
 #button-fully:hover #imagem-fully1-modal,
 #button-fully:hover #imagem-fully2-modal {
-    uso depois depois se necessário - mateus 
+    uso depois depois se necessário - eu 
 }
 */
 
@@ -890,6 +890,9 @@ dialog > button {
 /**/
 
 @media (max-width: 768px){
+    /*Critico, para o servico - eu
+    full-rendered*/
+
     #fully-rendered {
         flex-direction: column !important;
         align-items: center !important;
@@ -944,5 +947,58 @@ dialog > button {
         right: -10%;
         top: 10%;
         width: 90%;
+    }
+
+    /*Stylized*/
+
+    #stylized {
+        flex-direction: column-reverse !important;
+        align-items: center !important;
+        padding: 55px 15px 40px 15px !important;
+        gap: 30px !important;
+    }
+    #papel-stylized {
+        width: 82% !important;
+        max-width: 310px !important;
+        margin-right: 15px !important;
+    }
+
+    #button-stylized {
+        position: relative !important;
+        top: auto !important;
+        right: auto !important;
+        bottom: auto !important;
+        left: auto !important;
+        transform: none !important;
+        width: 240px !important;
+        height: 220px !important;
+        margin: 20px auto 0 auto !important;
+    }
+
+    /*Chibi*/
+
+    #chibi {
+        flex-direction: column;
+        align-items: center;
+        padding: 45px 15px 40px 15px;
+        gap: 30px;
+    }
+
+    #papel-chibi {
+        width: 82%;
+        max-width: 310px;
+        margin-right: 15px;
+    }
+
+    #button-chibi {
+        position: relative;
+        top: auto;
+        right: auto;
+        left: auto;
+        bottom: auto;
+        transform: none;
+        width: 240px;
+        height: 220px;
+        margin: 20px;
     }
 }
