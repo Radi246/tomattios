@@ -453,6 +453,7 @@ section h2 {
     top: -3.5%;
 }
 
+
 #estrela-rendered{
     position: absolute;
     transform: rotate(-25deg);
@@ -884,4 +885,64 @@ dialog > button {
 .item-6 { grid-column: 2 / 3; grid-row: 3 / 4; } 
 .item-7 { grid-column: 1 / 3; grid-row: 4 / 5; } 
 .item-8 { grid-column: 3 / 4; grid-row: 3 / 5; } 
-.item-9 { grid-column: 4 / 5; grid-row: 3 / 5; } 
+.item-9 { grid-column: 4 / 5; grid-row: 3 / 5; }
+
+/**/
+
+@media (max-width: 768px){
+    #fully-rendered {
+        flex-direction: column !important;
+        align-items: center !important;
+        padding: 40px 15px 30px 15px !important;
+        gap: 30px !important;
+    }
+
+    #pap-estrela-coelho{
+        width: 82% !important;
+        max-width: 310px !important;
+        padding-left: 0 !important;
+        margin-right: 15px;
+    }
+
+    #button-fully {
+        position: relative !important;
+        transform: none !important;
+        width: 240px !important;
+        height: 220px !important;
+        margin: 20px auto !important;
+        top: auto !important;
+        right: auto !important;
+        left: auto !important;
+        bottom: auto !important;
+    }
+
+    #button-fully .imagem-servico{
+        height: auto;
+        width: 70%;
+    }
+
+    #imagem-fully1-modal,
+    #imagem-fully2-modal {
+        width: 100% !important;
+        height: 100% !important;
+        left: 0 !important;
+        right: auto !important;
+    }
+
+    #comission-titulo h2 img{
+        width: 100%;
+        max-width: 320px;
+    }
+
+    #exemplo-fully {
+        width: 75%;
+        padding-left: 0;
+        margin-bottom: 20px;
+    }
+
+    #img-fully1 {
+        right: -10%;
+        top: 10%;
+        width: 90%;
+    }
+}
