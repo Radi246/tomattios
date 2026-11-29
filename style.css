@@ -685,9 +685,9 @@ button img {
     width: 30%;
 }
 
-/*Modal aqui tá começando*/
+/*Modal aqui tá começando - mateus*/
 
-/* 1. Modal ocupando a tela inteira sem scroll */
+
 dialog[open] {
     display: flex;
     flex-direction: column;
@@ -705,7 +705,7 @@ dialog[open] {
     height: 100vh;
     max-width: 100vw;
     max-height: 100vh;
-    overflow: hidden; /* Remove qualquer barra de rolagem */
+    overflow: hidden; 
 }
 
 dialog::backdrop {
@@ -717,7 +717,7 @@ dialog::backdrop {
     left: auto;
     right: auto;
     width: 70vw;
-    height: 75vh; /* Altura máxima para caber na tela com o botão Fechar embaixo */
+    height: 75vh; 
     display: flex;
     justify-content: center;
     align-items: center;
@@ -726,7 +726,7 @@ dialog::backdrop {
 
 
 dialog > button {
-    position: static; /* Impede que fique flutuando no meio da imagem */
+    position: static; 
     transform: none;
     background-color: #CF3637;
     color: #E7FFF8;
@@ -785,10 +785,12 @@ dialog > button {
     transition: all 0.3s ease-in-out;
 }
 
+/*
 #button-fully:hover #imagem-fully1-modal,
 #button-fully:hover #imagem-fully2-modal {
-    
+    uso depois depois se necessário - mateus 
 }
+*/
 
 .img-button {
     display: inline-grid;
@@ -854,36 +856,32 @@ dialog > button {
 /**/
 
 .mosaico-grid {
-  display: grid;
-  /* Divide em 4 colunas de tamanhos iguais */
-  grid-template-columns: repeat(4, 1fr);
-  /* Define 4 linhas com altura base (ajuste conforme sua tela) */
-  grid-template-rows: repeat(4, 220px); 
-  gap: 12px; /* Espaçamento entre as imagens */
-  max-width: 100%;
-  margin: 40px auto;
-  padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(4, 220px); 
+    max-width: 100%;
+    margin: 40px auto;
+    padding: 0 20px;
 }
 
 .item {
   overflow: hidden;
 }
 
-/* Faz a imagem preencher todo o quadro sem esticar ou deformar */
 .item img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
 }
 
-/* Posicionamento exato baseado nos quadros vermelhos */
-.item-1 { grid-column: 1 / 3; grid-row: 1 / 3; } /* Grande superior esquerdo */
-.item-2 { grid-column: 3 / 4; grid-row: 1 / 2; } /* Superior meio */
-.item-3 { grid-column: 4 / 5; grid-row: 1 / 3; } /* Vertical direito */
-.item-4 { grid-column: 3 / 4; grid-row: 2 / 3; } /* Centro meio */
-.item-5 { grid-column: 1 / 2; grid-row: 3 / 4; } /* Pequeno esquerdo 1 */
-.item-6 { grid-column: 2 / 3; grid-row: 3 / 4; } /* Pequeno esquerdo 2 */
-.item-7 { grid-column: 1 / 3; grid-row: 4 / 5; } /* Barra horizontal inferior esquerda */
-.item-8 { grid-column: 3 / 4; grid-row: 3 / 5; } /* Inferior meio */
-.item-9 { grid-column: 4 / 5; grid-row: 3 / 5; } /* Inferior direito */
+
+.item-1 { grid-column: 1 / 3; grid-row: 1 / 3; } 
+.item-2 { grid-column: 3 / 4; grid-row: 1 / 2; } 
+.item-3 { grid-column: 4 / 5; grid-row: 1 / 3; } 
+.item-4 { grid-column: 3 / 4; grid-row: 2 / 3; } 
+.item-5 { grid-column: 1 / 2; grid-row: 3 / 4; } 
+.item-6 { grid-column: 2 / 3; grid-row: 3 / 4; } 
+.item-7 { grid-column: 1 / 3; grid-row: 4 / 5; } 
+.item-8 { grid-column: 3 / 4; grid-row: 3 / 5; } 
+.item-9 { grid-column: 4 / 5; grid-row: 3 / 5; } 
