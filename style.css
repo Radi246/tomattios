@@ -220,6 +220,10 @@ section h2 {
     margin: 30px;
 }
 
+#about-me-title {
+    text-align: center;
+}
+
 #about-me p {
     width: 50%;
 }
@@ -1000,5 +1004,45 @@ dialog > button {
         width: 240px;
         height: 220px;
         margin: 20px;
+    }
+
+    /*About-me*/
+
+    #about-me  {
+        flex-direction: column;
+        margin: 20px 16px;
+        gap: 20px;
+    }
+
+    #about-me p {
+        width: 100%;
+        text-align: center;
+    }
+
+    #about-me img {
+        width: 250px;
+    }
+
+    /*Portifolio*/
+    /*Tou fazend alguns ajustes para celular, to deixando as imagens tudo em baixo da outra no celular*/
+
+    .mosaico-grid {
+        grid-template-columns: (1, 1fr);
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        gap: 16px;
+        padding: 0 16px;
+        margin: 20px auto;
+    }
+
+    .item-1, .item-2, .item-3, .item-4, 
+    .item-5, .item-6, .item-7, .item-8, .item-9 {
+        grid-column: auto;
+        grid-row: auto;
+    }
+
+    .item img {
+        height: auto;
+        object-fit: contain;
     }
 }
