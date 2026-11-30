@@ -1,4 +1,3 @@
-// Seleciona TODOS os carrosséis da página
 const todosCarrosseis = document.querySelectorAll(".carrossel");
 
 todosCarrosseis.forEach((carrossel) => {
